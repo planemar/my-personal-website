@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artyom Ridel | Senior Software Engineer</title>
+    <meta name="description"
+        content="Portfolio of Artyom Ridel, a Senior Software Engineer with 8 years of experience.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="split-layout">
+        <!-- FIXED LEFT PANEL -->
+        <aside class="left-panel">
+            <div class="left-content">
+                <header class="hero-intro">
+                    <span class="greeting">Hi, I'm</span>
+                    <div class="name-status-wrapper">
+                        <h1 class="name">Artyom Ridel</h1>
+                        <span class="status-badge" data-tooltip="Looking for new opportunities">
+                            <span class="status-dot"></span>
+                        </span>
+                    </div>
+                    <h2 class="title">Senior Software Engineer</h2>
+                    <div class="code-window" style="margin-top: 1.5rem; max-width: 100%;">
+                        <div class="window-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <pre><code><span class="keyword">const</span> <span class="variable">engineer</span> = {
+    <span class="property">name</span>: <span class="string">'Artyom Ridel'</span>,
+    <span class="property">experience</span>: <span class="string">'8 years'</span>,
+    <span class="property">focus</span>: [<span class="string">'Backend'</span>, <span class="string">'Data'</span>, <span class="string">'Cloud'</span>],
+    <span class="property">location</span>: <span class="string">'Sydney, Australia'</span>,
+    <span class="property">visa</span>: <span class="string">'Permanent Resident'</span>
+};</code></pre>
+                    </div>
+                </header>
+
+                <nav class="sidebar-nav">
+                    <ul class="nav-links">
+                        <li><a href="#experience" class="active"><span class="nav-line"></span>Experience</a></li>
+                        <li><a href="#projects"><span class="nav-line"></span>Projects</a></li>
+                    </ul>
+                </nav>
+
+                <div class="left-footer">
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/artyom-ridel-996367149/" target="_blank" rel="noopener"
+                            class="icon-btn" data-tooltip="LinkedIn" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="mailto:contact@aridel.dev" class="icon-btn" data-tooltip="Email" aria-label="Email">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                    <button id="theme-toggle" class="theme-btn icon-btn" data-tooltip="Toggle Theme"
+                        aria-label="Toggle theme">
+                        <svg class="icon-sun" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20"
+                            height="20" style="display: none;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                        <svg class="icon-moon" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20"
+                            height="20" style="display: none;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                        </svg>
+                        <svg class="icon-system" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20"
+                            height="20">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- SCROLLING RIGHT PANEL -->
+        <main class="right-panel">
+            <!-- Experience Section -->
+            <section id="experience" class="section fade-in">
+                <div class="section-header">
+                    <h2>Experience</h2>
+                    <div class="line"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div class="company-info">
+                                    <a href="https://benchmedia.com/" target="_blank" rel="noopener"
+                                        class="company-name">Bench Media
+                                    </a>
+                                    <button type="button" class="company-tooltip-trigger"
+                                        data-tooltip="Data-driven digital media agency delivering programmatic advertising and analytics for enterprise clients"
+                                        aria-label="About Bench Media" aria-expanded="false">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor"
+                                            stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                        </svg>
+                                    </button>
+                                    <span class="company-location">Sydney, Australia</span>
+                                </div>
+                                <span class="date">Nov 2018 – Oct 2024</span>
+                            </div>
+
+                            <div class="role-group">
+                                <div class="role-item">
+                                    <div class="role-header">
+                                        <h4>Senior Software Engineer</h4>
+                                        <span class="role-date">Dec 2020 – Oct 2024</span>
+                                    </div>
+                                    <p class="role-description">
+                                        I led a small engineering squad of three, focusing on technical mentorship and
+                                        architecture. Under the hood, I worked with Scala and Spark to process over 10M+
+                                        daily ad records via Airflow and AWS EMR, managing to slash our EMR costs by 40%
+                                        along the way. I also spent a lot of time building out fast, event-driven
+                                        pipelines utilising AWS ECS, SNS/SQS, and Lambda.
+                                    </p>
+                                    <div class="project-tags" style="margin-top: 1rem;">
+                                        <span class="tag small">Golang</span>
+                                        <span class="tag small">Scala</span>
+                                        <span class="tag small">Apache Spark</span>
+                                        <span class="tag small">Apache Airflow</span>
+                                        <span class="tag small">AWS</span>
+                                        <span class="tag small">CloudFormation</span>
+                                    </div>
+                                </div>
+
+                                <div class="role-item">
+                                    <div class="role-header">
+                                        <h4>Software Engineer</h4>
+                                        <span class="role-date">Nov 2018 – Dec 2020</span>
+                                    </div>
+                                    <p class="role-description">
+                                        I built and shipped Golang microservices that kept data flowing smoothly from
+                                        sources like Google Ads and Facebook Ads. It was my job to make sure our
+                                        pipelines could scale and aggregate all that advertising data efficiently,
+                                        keeping our MongoDB and PostgreSQL databases healthy. I also maintained our
+                                        GitLab CI/CD pipelines to make deployments a breeze.
+                                    </p>
+                                    <div class="project-tags" style="margin-top: 1rem;">
+                                        <span class="tag small">Golang</span>
+                                        <span class="tag small">PostgreSQL</span>
+                                        <span class="tag small">MongoDB</span>
+                                        <span class="tag small">REST APIs</span>
+                                        <span class="tag small">GitLab CI/CD</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>Full Stack Software Engineer</h3>
+                                <div class="company-info">
+                                    <span class="company-name">Linkorn</span>
+                                    <button type="button" class="company-tooltip-trigger"
+                                        data-tooltip="Technology consulting firm providing software engineers to enterprise clients"
+                                        aria-label="About Linkorn" aria-expanded="false">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor"
+                                            stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                        </svg>
+                                    </button>
+                                    <span class="company-location">Saratov, Russia</span>
+                                </div>
+                                <span class="date">Apr 2017 – Nov 2018</span>
+                            </div>
+                            <p class="role-description">
+                                I designed and rolled out a custom analytics dashboard that replaced a clunky legacy
+                                system, dropping load times from 8 seconds down to just 1 second. I got to work directly
+                                with the users to figure out exactly how the old metric formulas worked, and then
+                                brought everything to life using responsive Vue.js UIs powered by Golang on the backend.
+                            </p>
+                            <div class="project-tags" style="margin-top: 1rem;">
+                                <span class="tag small">Golang</span>
+                                <span class="tag small">JavaScript</span>
+                                <span class="tag small">Vue.js</span>
+                                <span class="tag small">Meteor.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>Software Engineer</h3>
+                                <div class="company-info">
+                                    <a href="https://rainbowsoft.ru/" target="_blank" rel="noopener"
+                                        class="company-name">Rainbowsoft
+                                    </a>
+                                    <button type="button" class="company-tooltip-trigger"
+                                        data-tooltip="Transportation management software for automated traffic monitoring and freight compliance systems"
+                                        aria-label="About Rainbowsoft" aria-expanded="false">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor"
+                                            stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                        </svg>
+                                    </button>
+                                    <span class="company-location">Saratov, Russia</span>
+                                </div>
+                                <span class="date">Aug 2016 – Apr 2017</span>
+                            </div>
+                            <p class="role-description">
+                                I built out a full-stack internal admin panel for handling complex permits using Golang,
+                                JS, and Postgres. I also made life easier for our clients by creating an automated
+                                on-premise installer, and prototyped a cool math-heavy cargo placement tool to optimise
+                                weight distribution across truck axles.
+                            </p>
+                            <div class="project-tags" style="margin-top: 1rem;">
+                                <span class="tag small">Golang</span>
+                                <span class="tag small">JavaScript</span>
+                                <span class="tag small">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Projects -->
+            <section id="projects" class="section fade-in">
+                <div class="section-header">
+                    <h2>Projects</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="project-card glass-card">
+                    <h3>AI Cooking Assistant</h3>
+                    <div class="project-tags">
+                        <span class="tag small">TypeScript</span>
+                        <span class="tag small">Chroma</span>
+                        <span class="tag small">Gemini API</span>
+                    </div>
+                    <p>A RAG (Retrieval-Augmented Generation) chatbot for your personal recipe collection. It allows
+                        chatting with a cookbook. Built to gain hands-on experience with RAG architectures.</p>
+                    <a href="https://github.com/planemar/cooking-assistant" class="project-link" target="_blank"
+                        rel="noopener">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"
+                            fill="none" stroke-linecap="round" stroke-linejoin="round" class="icon-github">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                        View Repository
+                    </a>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section contact fade-in">
+                <div class="glass-card contact-card">
+                    <h2>Get In Touch</h2>
+                    <p>Whether you have a question or just want to say hi, let's connect!</p>
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/artyom-ridel-996367149/" target="_blank" rel="noopener"
+                            class="btn btn-primary">LinkedIn</a>
+                        <a href="mailto:contact@aridel.dev" class="btn btn-secondary">Email Me</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
