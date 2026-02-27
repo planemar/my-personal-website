@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#09090b"/>
+  <!-- Left angle bracket < -->
+  <path d="M52 36 L20 64 L52 92" fill="none" stroke="#0f766e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Forward slash / -->
+  <path d="M72 28 L56 100" fill="none" stroke="#fafafa" stroke-width="10" stroke-linecap="round"/>
+  <!-- Right angle bracket > -->
+  <path d="M76 36 L108 64 L76 92" fill="none" stroke="#0f766e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

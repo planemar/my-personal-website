@@ -46,8 +46,14 @@ async function build() {
     htmlContent = htmlContent.replace(/script(\.[a-fA-F0-9]+)?\.js/g, jsFileTarget);
     fs.writeFileSync(path.join(distDir, 'index.html'), htmlContent);
 
+    // Copy static assets
+    for (const file of ['favicon.svg', 'site.webmanifest']) {
+        fs.copyFileSync(path.join(srcDir, file), path.join(distDir, file));
+    }
+    console.log('✓ Static assets copied.');
+
     console.log('✓ Assets processed.');
-    console.log('\n🎉 Build complete! You can deploy the contents of the "/dist" folder.');
+    console.log('\nBuild complete! You can deploy the contents of the "/dist" folder.');
 }
 
 build().catch(console.error);

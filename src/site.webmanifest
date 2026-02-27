@@ -1,0 +1,8 @@
+{
+  "name": "Artyom Ridel | Senior Software Engineer",
+  "short_name": "Artyom Ridel",
+  "icons": [{ "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" }],
+  "theme_color": "#09090b",
+  "background_color": "#09090b",
+  "display": "browser"
+}

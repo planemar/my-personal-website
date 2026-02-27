@@ -89,6 +89,15 @@ jobs:
               --content-type "application/javascript"
           done
 
+      - name: Upload static assets
+        run: |
+          aws s3 cp dist/favicon.svg "${{ secrets.S3_PATH }}favicon.svg" \
+            --cache-control "public, max-age=86400" \
+            --content-type "image/svg+xml"
+          aws s3 cp dist/site.webmanifest "${{ secrets.S3_PATH }}site.webmanifest" \
+            --cache-control "public, max-age=86400" \
+            --content-type "application/manifest+json"
+
       - name: Delete stale files
         run: |
           aws s3 sync dist/ "${{ secrets.S3_PATH }}" \
